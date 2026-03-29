@@ -1,0 +1,80 @@
+{
+  "LIS-GIG": {
+    "melhor_preco": 630,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Lisboa",
+    "nome_destino": "Rio de Janeiro"
+  },
+  "OPO-REC": {
+    "melhor_preco": 723,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Porto",
+    "nome_destino": "Recife"
+  },
+  "LIS-REC": {
+    "melhor_preco": 730,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Lisboa",
+    "nome_destino": "Recife"
+  },
+  "OPO-GRU": {
+    "melhor_preco": 777,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Porto",
+    "nome_destino": "São Paulo"
+  },
+  "LIS-CNF": {
+    "melhor_preco": 833,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Lisboa",
+    "nome_destino": "Belo Horizonte"
+  },
+  "LIS-GRU": {
+    "melhor_preco": 842,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Lisboa",
+    "nome_destino": "São Paulo"
+  },
+  "LIS-FLN": {
+    "melhor_preco": 854,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Lisboa",
+    "nome_destino": "Florianópolis"
+  },
+  "LIS-VIX": {
+    "melhor_preco": 931,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Lisboa",
+    "nome_destino": "Vitória"
+  },
+  "OPO-GIG": {
+    "melhor_preco": 983,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Porto",
+    "nome_destino": "Rio de Janeiro"
+  },
+  "LIS-NVT": {
+    "melhor_preco": 1006,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Lisboa",
+    "nome_destino": "Navegantes"
+  },
+  "OPO-VIX": {
+    "melhor_preco": 1028,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Porto",
+    "nome_destino": "Vitória"
+  },
+  "OPO-FLN": {
+    "melhor_preco": 1076,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Porto",
+    "nome_destino": "Florianópolis"
+  },
+  "OPO-CNF": {
+    "melhor_preco": 1161,
+    "ultima_atualizacao": "29/03/2026 00:45",
+    "nome_origem": "Porto",
+    "nome_destino": "Belo Horizonte"
+  }
+}
